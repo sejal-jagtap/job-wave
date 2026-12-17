@@ -1,24 +1,24 @@
 {
- "last_run": 1797497963.1182268,
- "duration_s": 21.7,
- "fetched": 22436,
- "unique": 21679,
- "matched": 567,
- "new_this_run": 3,
+ "last_run": 1797521834.1947858,
+ "duration_s": 39.4,
+ "fetched": 22175,
+ "unique": 21420,
+ "matched": 571,
+ "new_this_run": 4,
  "first_run": false,
  "alert_channels": [],
  "rejections": [
   [
    "role family",
-   18915
+   18686
   ],
   [
    "excluded keyword / seniority",
-   677
+   660
   ],
   [
    "not entry level",
-   347
+   337
   ],
   [
    "5+",
@@ -26,27 +26,27 @@
   ],
   [
    "off-target role (analyst / consulting / business)",
-   198
+   196
   ],
   [
    "senior, experience not stated",
-   156
+   154
   ],
   [
    "degree",
-   149
+   150
   ],
   [
    "non-US",
-   124
+   127
   ],
   [
    "internship",
-   88
+   83
   ],
   [
    "4+",
-   79
+   78
   ],
   [
    "8+",
@@ -66,7 +66,7 @@
   ],
   [
    "10+",
-   14
+   13
   ],
   [
    "PhD role",
@@ -97,96 +97,97 @@
    1
   ]
  ],
- "sources_ok": 84,
+ "sources_ok": 83,
  "sources_failed": [
+  "lever:zoox",
   "workday:Barclays"
  ],
  "health": {
-  "greenhouse:anthropic": 719,
-  "greenhouse:databricks": 771,
-  "greenhouse:scaleai": 162,
-  "greenhouse:stripe": 738,
-  "greenhouse:airbnb": 176,
-  "greenhouse:robinhood": 212,
-  "greenhouse:figma": 155,
-  "greenhouse:datadog": 401,
-  "greenhouse:mongodb": 449,
-  "greenhouse:cloudflare": 553,
+  "greenhouse:anthropic": 720,
+  "greenhouse:databricks": 778,
+  "greenhouse:scaleai": 161,
+  "greenhouse:stripe": 737,
+  "greenhouse:airbnb": 177,
+  "greenhouse:robinhood": 213,
+  "greenhouse:figma": 157,
+  "greenhouse:datadog": 404,
+  "greenhouse:mongodb": 451,
+  "greenhouse:cloudflare": 555,
   "greenhouse:coinbase": 225,
   "greenhouse:pinterest": 132,
   "greenhouse:instacart": 101,
-  "greenhouse:lyft": 144,
-  "greenhouse:reddit": 180,
+  "greenhouse:lyft": 145,
+  "greenhouse:reddit": 181,
   "greenhouse:discord": 25,
-  "greenhouse:duolingo": 60,
-  "greenhouse:samsara": 301,
+  "greenhouse:duolingo": 59,
+  "greenhouse:samsara": 304,
   "greenhouse:roblox": 255,
-  "greenhouse:affirm": 218,
+  "greenhouse:affirm": 216,
   "greenhouse:brex": 274,
   "greenhouse:gusto": 89,
-  "greenhouse:asana": 119,
-  "greenhouse:dropbox": 81,
+  "greenhouse:asana": 118,
+  "greenhouse:dropbox": 83,
   "greenhouse:twilio": 105,
   "greenhouse:waymo": 323,
   "greenhouse:nuro": 90,
-  "greenhouse:toast": 302,
+  "greenhouse:toast": 304,
   "greenhouse:chime": 77,
   "greenhouse:block": 174,
-  "greenhouse:gitlab": 239,
-  "greenhouse:okta": 337,
+  "greenhouse:gitlab": 240,
+  "greenhouse:okta": 333,
   "greenhouse:elastic": 310,
-  "greenhouse:squarespace": 24,
+  "greenhouse:squarespace": 23,
   "greenhouse:sofi": 64,
   "greenhouse:carta": 63,
   "greenhouse:flexport": 229,
   "greenhouse:verkada": 360,
   "greenhouse:gemini": 5,
   "greenhouse:vercel": 78,
-  "greenhouse:faire": 70,
+  "greenhouse:faire": 69,
   "greenhouse:lattice": 7,
   "greenhouse:webflow": 0,
-  "greenhouse:braze": 400,
-  "greenhouse:klaviyo": 133,
-  "greenhouse:fivetran": 173,
+  "greenhouse:braze": 401,
+  "greenhouse:klaviyo": 134,
+  "greenhouse:fivetran": 172,
   "greenhouse:cockroachlabs": 7,
-  "greenhouse:pagerduty": 54,
-  "greenhouse:mercury": 65,
+  "greenhouse:pagerduty": 52,
+  "greenhouse:mercury": 64,
   "greenhouse:betterment": 19,
-  "greenhouse:spacex": 3562,
-  "greenhouse:sonyinteractiveentertainmentglobal": 181,
-  "lever:palantir": 312,
+  "greenhouse:spacex": 3564,
+  "greenhouse:sonyinteractiveentertainmentglobal": 180,
+  "lever:palantir": 314,
   "lever:spotify": 0,
-  "lever:zoox": 270,
+  "lever:zoox": "error",
   "lever:wealthfront": 13,
-  "ashby:openai": 898,
-  "ashby:cohere": 127,
+  "ashby:openai": 894,
+  "ashby:cohere": 128,
   "ashby:notion": 171,
-  "ashby:ramp": 185,
+  "ashby:ramp": 184,
   "ashby:perplexity": 146,
   "ashby:linear": 32,
   "ashby:replit": 34,
-  "ashby:harvey": 333,
-  "ashby:elevenlabs": 90,
+  "ashby:harvey": 331,
+  "ashby:elevenlabs": 89,
   "ashby:mercor": 94,
-  "ashby:sierra": 199,
-  "ashby:modal": 65,
+  "ashby:sierra": 198,
+  "ashby:modal": 64,
   "ashby:runway": 3,
   "ashby:pinecone": 9,
-  "ashby:vanta": 41,
+  "ashby:vanta": 39,
   "ashby:posthog": 10,
   "ashby:supabase": 81,
   "ashby:decagon": 90,
   "ashby:writer": 50,
   "ashby:plaid": 133,
   "ashby:snowflake": 408,
-  "workday:Salesforce": 96,
-  "workday:Capital One": 106,
+  "workday:Salesforce": 98,
+  "workday:Capital One": 102,
   "workday:Barclays": "error",
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": 493,
-  "jobright:2026-Business-Analyst-New-Grad": 72,
+  "jobright:2026-Software-Engineer-New-Grad": 497,
+  "jobright:2026-Business-Analyst-New-Grad": 69,
   "amazon:amazon.jobs": 799,
-  "simplify:newgrad": 3085
+  "simplify:newgrad": 3088
  },
  "fail_streak": {
   "greenhouse:anthropic": 0,
@@ -243,7 +244,7 @@
   "greenhouse:sonyinteractiveentertainmentglobal": 0,
   "lever:palantir": 0,
   "lever:spotify": 0,
-  "lever:zoox": 0,
+  "lever:zoox": 1,
   "lever:wealthfront": 0,
   "ashby:openai": 0,
   "ashby:cohere": 0,
@@ -268,7 +269,7 @@
   "ashby:snowflake": 0,
   "workday:Salesforce": 0,
   "workday:Capital One": 0,
-  "workday:Barclays": 78,
+  "workday:Barclays": 79,
   "smartrecruiters:Visa": 0,
   "jobright:2026-Software-Engineer-New-Grad": 0,
   "jobright:2026-Business-Analyst-New-Grad": 0,
