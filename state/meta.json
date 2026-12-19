@@ -1,16 +1,16 @@
 {
- "last_run": 1797690317.2983925,
- "duration_s": 28.5,
- "fetched": 22336,
- "unique": 21527,
+ "last_run": 1797705518.5126379,
+ "duration_s": 24.8,
+ "fetched": 22338,
+ "unique": 21532,
  "matched": 579,
- "new_this_run": 1,
+ "new_this_run": 0,
  "first_run": false,
  "alert_channels": [],
  "rejections": [
   [
    "role family",
-   18763
+   18768
   ],
   [
    "excluded keyword / seniority",
@@ -119,8 +119,8 @@
   "greenhouse:reddit": 175,
   "greenhouse:discord": 23,
   "greenhouse:duolingo": 61,
-  "greenhouse:samsara": 312,
-  "greenhouse:roblox": 258,
+  "greenhouse:samsara": 314,
+  "greenhouse:roblox": 256,
   "greenhouse:affirm": 219,
   "greenhouse:brex": 283,
   "greenhouse:gusto": 82,
@@ -150,7 +150,7 @@
   "greenhouse:fivetran": 168,
   "greenhouse:cockroachlabs": 7,
   "greenhouse:pagerduty": 43,
-  "greenhouse:mercury": 61,
+  "greenhouse:mercury": 60,
   "greenhouse:betterment": 17,
   "greenhouse:spacex": 3584,
   "greenhouse:sonyinteractiveentertainmentglobal": 174,
@@ -183,10 +183,10 @@
   "workday:Capital One": 101,
   "workday:Barclays": "error",
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": 513,
-  "jobright:2026-Business-Analyst-New-Grad": 65,
+  "jobright:2026-Software-Engineer-New-Grad": 514,
+  "jobright:2026-Business-Analyst-New-Grad": 66,
   "amazon:amazon.jobs": 806,
-  "simplify:newgrad": 3052
+  "simplify:newgrad": 3053
  },
  "fail_streak": {
   "greenhouse:anthropic": 0,
@@ -268,7 +268,7 @@
   "ashby:snowflake": 0,
   "workday:Salesforce": 0,
   "workday:Capital One": 0,
-  "workday:Barclays": 89,
+  "workday:Barclays": 90,
   "smartrecruiters:Visa": 0,
   "jobright:2026-Software-Engineer-New-Grad": 0,
   "jobright:2026-Business-Analyst-New-Grad": 0,
