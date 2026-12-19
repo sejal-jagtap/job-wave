@@ -1,20 +1,20 @@
 {
- "last_run": 1797667971.077953,
- "duration_s": 26.9,
- "fetched": 22339,
- "unique": 21528,
- "matched": 577,
- "new_this_run": 0,
+ "last_run": 1797690317.2983925,
+ "duration_s": 28.5,
+ "fetched": 22336,
+ "unique": 21527,
+ "matched": 579,
+ "new_this_run": 1,
  "first_run": false,
  "alert_channels": [],
  "rejections": [
   [
    "role family",
-   18768
+   18763
   ],
   [
    "excluded keyword / seniority",
-   679
+   680
   ],
   [
    "not entry level",
@@ -38,7 +38,7 @@
   ],
   [
    "non-US",
-   125
+   126
   ],
   [
    "internship",
@@ -105,7 +105,7 @@
   "greenhouse:anthropic": 726,
   "greenhouse:databricks": 745,
   "greenhouse:scaleai": 152,
-  "greenhouse:stripe": 742,
+  "greenhouse:stripe": 741,
   "greenhouse:airbnb": 189,
   "greenhouse:robinhood": 214,
   "greenhouse:figma": 152,
@@ -127,12 +127,12 @@
   "greenhouse:asana": 116,
   "greenhouse:dropbox": 78,
   "greenhouse:twilio": 103,
-  "greenhouse:waymo": 314,
+  "greenhouse:waymo": 313,
   "greenhouse:nuro": 92,
   "greenhouse:toast": 306,
   "greenhouse:chime": 76,
   "greenhouse:block": 178,
-  "greenhouse:gitlab": 227,
+  "greenhouse:gitlab": 228,
   "greenhouse:okta": 331,
   "greenhouse:elastic": 324,
   "greenhouse:squarespace": 20,
@@ -158,7 +158,7 @@
   "lever:spotify": 0,
   "lever:zoox": 272,
   "lever:wealthfront": 12,
-  "ashby:openai": 908,
+  "ashby:openai": 907,
   "ashby:cohere": 135,
   "ashby:notion": 173,
   "ashby:ramp": 183,
@@ -179,14 +179,14 @@
   "ashby:writer": 47,
   "ashby:plaid": 129,
   "ashby:snowflake": 404,
-  "workday:Salesforce": 98,
-  "workday:Capital One": 100,
+  "workday:Salesforce": 99,
+  "workday:Capital One": 101,
   "workday:Barclays": "error",
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": 517,
+  "jobright:2026-Software-Engineer-New-Grad": 513,
   "jobright:2026-Business-Analyst-New-Grad": 65,
   "amazon:amazon.jobs": 806,
-  "simplify:newgrad": 3051
+  "simplify:newgrad": 3052
  },
  "fail_streak": {
   "greenhouse:anthropic": 0,
@@ -268,7 +268,7 @@
   "ashby:snowflake": 0,
   "workday:Salesforce": 0,
   "workday:Capital One": 0,
-  "workday:Barclays": 88,
+  "workday:Barclays": 89,
   "smartrecruiters:Visa": 0,
   "jobright:2026-Software-Engineer-New-Grad": 0,
   "jobright:2026-Business-Analyst-New-Grad": 0,
