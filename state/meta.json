@@ -1,8 +1,8 @@
 {
- "last_run": 1797764285.658305,
- "duration_s": 23.1,
- "fetched": 22315,
- "unique": 21510,
+ "last_run": 1797782156.4213376,
+ "duration_s": 24.8,
+ "fetched": 22337,
+ "unique": 21530,
  "matched": 578,
  "new_this_run": 0,
  "first_run": false,
@@ -10,7 +10,7 @@
  "rejections": [
   [
    "role family",
-   18747
+   18766
   ],
   [
    "excluded keyword / seniority",
@@ -70,7 +70,7 @@
   ],
   [
    "PhD role",
-   5
+   6
   ],
   [
    "class of 2026",
@@ -103,10 +103,10 @@
  ],
  "health": {
   "greenhouse:anthropic": 725,
-  "greenhouse:databricks": 745,
+  "greenhouse:databricks": 744,
   "greenhouse:scaleai": 152,
   "greenhouse:stripe": 741,
-  "greenhouse:airbnb": 189,
+  "greenhouse:airbnb": 190,
   "greenhouse:robinhood": 215,
   "greenhouse:figma": 152,
   "greenhouse:datadog": 392,
@@ -141,7 +141,7 @@
   "greenhouse:flexport": 226,
   "greenhouse:verkada": 361,
   "greenhouse:gemini": 5,
-  "greenhouse:vercel": 82,
+  "greenhouse:vercel": 81,
   "greenhouse:faire": 69,
   "greenhouse:lattice": 9,
   "greenhouse:webflow": 0,
@@ -183,7 +183,7 @@
   "workday:Capital One": 101,
   "workday:Barclays": "error",
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": 509,
+  "jobright:2026-Software-Engineer-New-Grad": 532,
   "jobright:2026-Business-Analyst-New-Grad": 64,
   "amazon:amazon.jobs": 806,
   "simplify:newgrad": 3045
@@ -268,7 +268,7 @@
   "ashby:snowflake": 0,
   "workday:Salesforce": 0,
   "workday:Capital One": 0,
-  "workday:Barclays": 94,
+  "workday:Barclays": 95,
   "smartrecruiters:Visa": 0,
   "jobright:2026-Software-Engineer-New-Grad": 0,
   "jobright:2026-Business-Analyst-New-Grad": 0,
