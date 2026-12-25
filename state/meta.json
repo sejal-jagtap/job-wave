@@ -1,20 +1,20 @@
 {
- "last_run": 1798213935.4275649,
- "duration_s": 16.5,
- "fetched": 22166,
- "unique": 21364,
- "matched": 587,
- "new_this_run": 0,
+ "last_run": 1798232294.8654737,
+ "duration_s": 16.8,
+ "fetched": 22278,
+ "unique": 21461,
+ "matched": 602,
+ "new_this_run": 12,
  "first_run": false,
  "alert_channels": [],
  "rejections": [
   [
    "role family",
-   18595
+   18670
   ],
   [
    "excluded keyword / seniority",
-   673
+   674
   ],
   [
    "not entry level",
@@ -22,7 +22,7 @@
   ],
   [
    "off-target role (analyst / consulting / business)",
-   200
+   203
   ],
   [
    "5+",
@@ -38,14 +38,14 @@
   ],
   [
    "non-US",
-   121
-  ],
-  [
-   "internship",
-   82
+   125
   ],
   [
    "4+",
+   81
+  ],
+  [
+   "internship",
    81
   ],
   [
@@ -127,7 +127,7 @@
   "greenhouse:asana": 117,
   "greenhouse:dropbox": 82,
   "greenhouse:twilio": 111,
-  "greenhouse:waymo": 304,
+  "greenhouse:waymo": 303,
   "greenhouse:nuro": 99,
   "greenhouse:toast": 307,
   "greenhouse:chime": 75,
@@ -145,7 +145,7 @@
   "greenhouse:faire": 69,
   "greenhouse:lattice": 14,
   "greenhouse:webflow": 0,
-  "greenhouse:braze": 387,
+  "greenhouse:braze": 386,
   "greenhouse:klaviyo": 114,
   "greenhouse:fivetran": 170,
   "greenhouse:cockroachlabs": 7,
@@ -180,13 +180,13 @@
   "ashby:plaid": 126,
   "ashby:snowflake": 399,
   "workday:Salesforce": 99,
-  "workday:Capital One": 99,
+  "workday:Capital One": 98,
   "workday:Barclays": "error",
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": 431,
+  "jobright:2026-Software-Engineer-New-Grad": 430,
   "jobright:2026-Business-Analyst-New-Grad": 38,
-  "amazon:amazon.jobs": 833,
-  "simplify:newgrad": 3036
+  "amazon:amazon.jobs": 835,
+  "simplify:newgrad": 3150
  },
  "fail_streak": {
   "greenhouse:anthropic": 0,
@@ -268,7 +268,7 @@
   "ashby:snowflake": 0,
   "workday:Salesforce": 0,
   "workday:Capital One": 0,
-  "workday:Barclays": 116,
+  "workday:Barclays": 117,
   "smartrecruiters:Visa": 0,
   "jobright:2026-Software-Engineer-New-Grad": 0,
   "jobright:2026-Business-Analyst-New-Grad": 0,
