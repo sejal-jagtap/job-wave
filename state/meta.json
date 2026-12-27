@@ -1,16 +1,16 @@
 {
- "last_run": 1798358070.9588268,
- "duration_s": 23.8,
- "fetched": 22075,
- "unique": 21289,
+ "last_run": 1798383304.3305202,
+ "duration_s": 20.9,
+ "fetched": 22552,
+ "unique": 21683,
  "matched": 613,
- "new_this_run": 1,
+ "new_this_run": 0,
  "first_run": false,
  "alert_channels": [],
  "rejections": [
   [
    "role family",
-   18475
+   18868
   ],
   [
    "excluded keyword / seniority",
@@ -18,7 +18,7 @@
   ],
   [
    "not entry level",
-   349
+   350
   ],
   [
    "off-target role (analyst / consulting / business)",
@@ -70,7 +70,7 @@
   ],
   [
    "PhD role",
-   7
+   8
   ],
   [
    "class of 2026",
@@ -91,25 +91,19 @@
   [
    "12+",
    1
-  ],
-  [
-   "class of 2025",
-   1
   ]
  ],
- "sources_ok": 82,
+ "sources_ok": 84,
  "sources_failed": [
-  "workday:Barclays",
-  "jobright:2026-Software-Engineer-New-Grad",
-  "jobright:2026-Business-Analyst-New-Grad"
+  "workday:Barclays"
  ],
  "health": {
   "greenhouse:anthropic": 738,
   "greenhouse:databricks": 717,
   "greenhouse:scaleai": 150,
-  "greenhouse:stripe": 721,
+  "greenhouse:stripe": 722,
   "greenhouse:airbnb": 198,
-  "greenhouse:robinhood": 217,
+  "greenhouse:robinhood": 218,
   "greenhouse:figma": 152,
   "greenhouse:datadog": 375,
   "greenhouse:mongodb": 441,
@@ -121,7 +115,7 @@
   "greenhouse:reddit": 170,
   "greenhouse:discord": 27,
   "greenhouse:duolingo": 61,
-  "greenhouse:samsara": 324,
+  "greenhouse:samsara": 319,
   "greenhouse:roblox": 254,
   "greenhouse:affirm": 202,
   "greenhouse:brex": 283,
@@ -185,10 +179,10 @@
   "workday:Capital One": 98,
   "workday:Barclays": "error",
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": "error",
-  "jobright:2026-Business-Analyst-New-Grad": "error",
+  "jobright:2026-Software-Engineer-New-Grad": 435,
+  "jobright:2026-Business-Analyst-New-Grad": 40,
   "amazon:amazon.jobs": 834,
-  "simplify:newgrad": 3408
+  "simplify:newgrad": 3413
  },
  "fail_streak": {
   "greenhouse:anthropic": 0,
@@ -270,10 +264,10 @@
   "ashby:snowflake": 0,
   "workday:Salesforce": 0,
   "workday:Capital One": 0,
-  "workday:Barclays": 124,
+  "workday:Barclays": 125,
   "smartrecruiters:Visa": 0,
-  "jobright:2026-Software-Engineer-New-Grad": 1,
-  "jobright:2026-Business-Analyst-New-Grad": 1,
+  "jobright:2026-Software-Engineer-New-Grad": 0,
+  "jobright:2026-Business-Analyst-New-Grad": 0,
   "amazon:amazon.jobs": 0,
   "simplify:newgrad": 0
  }
